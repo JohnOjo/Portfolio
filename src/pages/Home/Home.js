@@ -75,9 +75,9 @@ export default class Home extends Component {
 
     render() {
         const bioTitle = 'Hi! I\'m John Ojo and I solve problems'
-        const bioSubTitleStart = 'Software Engineer |'
+        const bioSubTitleStart = 'Senior Software Engineer |'
         const bioSubTitleEnd = ' AWS Certified | Microsoft Azure Certified'
-        const bioBody = 'What I love the most about my field is that it\'s all about solving problems, challenging each other as a team, enhancing user experience and continuously improving. I want to be part of a team that thinks differently and has various approaches to problem-solving while adding value to people. I want to be a bridge between customers and their solutions, and I want to build software that inspires and makes an impact.'
+        const bioBody = 'Senior Software Engineer with 8+ years of experience designing, building, and scaling cloud-native backend microservices, event-driven architectures, and modern web applications. Expert in JavaScript, TypeScript, Java, Node.js, React, Angular, Kubernetes, Kafka, PostgreSQL, and AWS/Azure cloud infrastructure. Strong background in legacy-to-cloud migrations, domain-driven design (DDD), and AI-assisted developer workflows. Experienced Technical Team Lead with a track record of driving cross-border delivery and mentoring engineering teams.'
         const linkedInLink = 'https://www.linkedin.com/in/john-ojo-b2b24115b/'
         const leetCodeLink = 'https://leetcode.com/johnojo97/'
         const technologiesUsed = [
